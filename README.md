@@ -1,0 +1,1 @@
+This project was created as part of the 42 core curriculum. The subject of this project follows version 19. Unlike previous versions, there is no bonus section, and the linked list functions are now included as mandatory requirements. All functions have been tested by the Moulinette and received a score of 100.
